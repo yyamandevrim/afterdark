@@ -57,6 +57,14 @@ a:focus-visible {
   gap: clamp(2.75rem, 7vw, 7rem);
 }
 
+.site-nav {
+  display: flex;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem;
+  background: var(--night);
+  color: var(--white);
+}
+
 .eyebrow {
   margin: 0 0 1.25rem;
   color: var(--lavender);
@@ -170,4 +178,11 @@ h2 {
   .sky-photo {
     width: min(100%, 24rem);
   }
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+    .sky-photo img {
+        transition: transform 600ms both;
+    }
 }
